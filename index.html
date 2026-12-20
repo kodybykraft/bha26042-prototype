@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bron Afon website prototype · Kode by Kraft</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+
+<div class="proto-strip" role="note">
+  <div class="wrap">
+    <span data-i18n-html="proto">Prototype by <strong>Kode by Kraft</strong> for tender BHA26042. This is not the live Bron Afon website, and nothing you enter is sent anywhere.</span>
+    <button type="button" id="notesBtn" aria-pressed="false" data-i18n="notesBtn">Show design notes</button>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#/" aria-label="Bron Afon home"><img src="img/logo.svg" alt="Bron Afon" width="150" height="40"></a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="#/find-a-home" data-i18n="navHomes">Our homes</a></li>
+        <li><a href="#/page/residents" data-i18n="navResidents">Residents</a></li>
+        <li><a href="#/page/community" data-i18n="navCommunity">Community</a></li>
+        <li><a href="#/page/about" data-i18n="navAbout">About us</a></li>
+        <li><a href="#/page/contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn search-btn" href="#/search"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="search-label" data-i18n="navSearch">Search</span></a>
+      <button type="button" class="lang-btn" id="langBtn" lang="cy">Cymraeg</button>
+      <a class="btn btn-primary btn-portal" href="#/page/residents" data-portal><span data-i18n="portal">My Bron Afon</span></a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu"><span data-i18n="menu">Menu</span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="wrap">
+      <ul>
+        <li class="menu-portal"><a class="btn btn-primary" href="#/page/residents" data-i18n="portal">My Bron Afon</a></li>
+        <li><a href="#/rent" data-i18n="taskRent">Pay my rent</a></li>
+        <li><a href="#/repair" data-i18n="taskRepair">Report a repair</a></li>
+        <li><a href="#/find-a-home" data-i18n="taskHome">Find a home</a></li>
+        <li><a href="#/page/residents" data-i18n="navResidents">Residents</a></li>
+        <li><a href="#/page/community" data-i18n="navCommunity">Community</a></li>
+        <li><a href="#/page/about" data-i18n="navAbout">About us</a></li>
+        <li><a href="#/page/contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="welsh-flag"><div class="wrap" data-i18n="welshFlag"></div></div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="img/bron_afon_logo_white.svg" alt="Bron Afon" width="165" height="44">
+        <p style="margin-top:16px" data-i18n="footHub">Customer Hub, 8am to 5pm, Monday to Friday. Out of hours, emergency repair calls go to our emergency service.</p>
+        <p style="margin-top:12px"><a class="footer-tel" href="tel:01633620111">01633 620111</a></p>
+        <p style="margin-top:8px"><a href="mailto:enquiries@bronafon.org.uk">enquiries@bronafon.org.uk</a></p>
+      </div>
+      <div>
+        <h2 data-i18n="footDo">Do it online</h2>
+        <ul>
+          <li><a href="#/rent" data-i18n="taskRent">Pay my rent</a></li>
+          <li><a href="#/repair" data-i18n="taskRepair">Report a repair</a></li>
+          <li><a href="#/find-a-home" data-i18n="taskHome">Find a home</a></li>
+          <li><a href="#/page/residents" data-i18n="portal">My Bron Afon</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="footAbout">About Bron Afon</h2>
+        <ul>
+          <li><a href="#/page/your-voice" data-i18n="footVoice">Your Voice</a></li>
+          <li><a href="#/page/careers" data-i18n="footCareers">Careers</a></li>
+          <li><a href="#/page/accessibility" data-i18n="footAccess">Accessibility statement</a></li>
+          <li><a href="#/page/privacy" data-i18n="footPrivacy">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-small" data-i18n="footSmall">Bron Afon Community Housing. Prototype for discussion only: content is taken from bronafon.org.uk, and items marked "sample" show where live data would appear.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
